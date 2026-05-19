@@ -96,7 +96,7 @@ function calcAge() {
 const dob = document.getElementById("dob").value;
 
 if (!dob) {
-alert("Please enter a date of birth.");
+alert("Enter a date of birth.");
 return;
 }
 
@@ -104,7 +104,7 @@ const birth = new Date(dob);
 const today = new Date();
 
 if (birth > today) {
-document.getElementById("result").textContent = "That date is in the future!";
+document.getElementById("result").textContent = "Invalid";
 document.getElementById("details").textContent = "";
 return;
 }
